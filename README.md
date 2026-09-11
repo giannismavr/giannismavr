@@ -76,15 +76,6 @@ Co-founder of **ILUMA Digital Agency**, where I handle web development, hosting 
 
 ---
 
-### 🚀 Highlights & Projects
-- **BillMaster** — Cloud-native app on MicroK8s (Hetzner Cloud), IaC with OpenTofu/Ansible, Vault-managed secrets, Jenkins/ArgoCD GitOps pipeline, k6 SLA testing (Gold/Silver/Bronze tiers).
-- **Diploma Thesis** *(in progress)* — Backup automation with Bareos on Proxmox VE: production-grade Python scripts + REST API client exporting Prometheus metrics.
-- **Ansible Automation Project** — 11-role playbook covering MicroK8s, Vault, MinIO, Jenkins, ArgoCD, Prometheus/Grafana, Knative, AWS Lambda.
-- **AWS Cloud Systems Design** — Municipal library management system on AWS: IaaS vs. Hybrid IaaS-PaaS, availability & cost analysis.
-- **File Encryption System** — Python, HMAC/AEAD/Argon2id/HKDF, key rotation, Flask UI.
-
----
-
 ### 🎓 Education
 - **MSc** Cloud & Edge Systems and Applications — Harokopio University of Athens *(2025–2027, in progress)*
 - **BSc** Informatics & Telematics — Harokopio University of Athens *(2020–2025)*
